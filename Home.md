@@ -6,12 +6,14 @@ This assumes that you already have installed Docker on Windows 10 (1809 or later
 ### Windows 10
 1.	Download https://raw.githubusercontent.com/tfenster/BCinaB/master/stuff/docker-compose.yml and put in a folder, say c:\bcinab
 2. You should already have Docker Compose as it comes with Docker on Windows. To make sure, open a cmd and run `docker-compose`. This should give you usage instructions for Docker Compose
+
 Continue with the steps below "On both OS"
 
 ### Windows Server 2019
 
 1.	Download https://raw.githubusercontent.com/tfenster/BCinaB/master/stuff/docker-compose.server2019.yml, rename it to docker-compose.yml and put in a folder, say c:\bcinab
 2.	If you haven’t already, install Docker Compose as described here https://docs.docker.com/compose/install/#install-compose, tab "Windows". The instructions for Windows Server 2016 also work on 2019
+
 Continue with the steps below "On both OS"
 
 ### On both OS
