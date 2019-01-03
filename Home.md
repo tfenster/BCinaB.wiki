@@ -26,3 +26,7 @@ Continue with the steps below "On both OS"
 
 ### What happens when the host machine restarts
 During restart unfortunately the latest Windows versions lose the Docker networks (see https://github.com/moby/moby/issues/38358). That means that you can’t simple restart the containers. The most failsafe way would be `docker-compose down` (removes everything) and then `docker-compose up` again. That should create everything again and also only take a couple of seconds
+
+### How to update to a new release
+1. Repeat step 1 above for your operating system
+2. Run `docker-compose up` again. This will pull the new release and update your containers
