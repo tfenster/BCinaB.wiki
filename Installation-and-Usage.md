@@ -30,3 +30,6 @@ During restart unfortunately the latest Windows versions lose the Docker network
 ### How to update to a new release
 1. Repeat step 1 above for your operating system
 2. Run `docker-compose up` again. This will pull the new release and update your containers
+
+###  How to get notified if a new release is available
+Follow the instructions [here](https://help.github.com/articles/watching-and-unwatching-releases-for-a-repository/) and you will get a notification when a new release is available
