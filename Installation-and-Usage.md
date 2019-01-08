@@ -20,7 +20,7 @@ For all of the following tasks, open a PowerShell and run `Import-Module c:\full
   * Run `Update-BCinaB` (this will stop BCinaB, download the current version of the BCinaB compose files and start BCinaB again)
 
 ### What happens when the host machine restarts
-During restart unfortunately the latest Windows versions lose the Docker networks (see https://github.com/moby/moby/issues/38358). That means that you can’t simple restart the containers. The most failsafe way would be `docker-compose down` (removes everything) and then `docker-compose up` again. That should create everything again and also only take a couple of seconds
+During restart unfortunately the latest Windows versions lose the Docker networks (see https://github.com/moby/moby/issues/38358). That means that you can’t simple restart the containers. The most failsafe way would be `Stop-BCinaB` (removes everything) and then `Start-BCinaB` again. That should create everything again and also only take a couple of seconds
 
 ###  How to get notified if a new release is available
 Follow the instructions [here](https://help.github.com/articles/watching-and-unwatching-releases-for-a-repository/) and you will get a notification when a new release is available
