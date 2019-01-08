@@ -12,9 +12,7 @@ This assumes that you already have installed Docker on Windows 10 (1809 or later
 ### Start, stop and update
 For all of the following tasks, open a PowerShell and run `Import-Module c:\full-path\BCinaB.psm1` where "full-path" needs to be replaced with the folder where you downloaded it
 * Start: 
-  * To start on Windows 10, run `Start-BCinaB`. 
-  * To start on Windows Server, run `Start-BCinaB -DockerEnterpriseEdition`
-  * If you want to use [NavContainerHelper](https://github.com/Microsoft/navcontainerhelper) integration, add `-NavContainerHelper`
+  * To start, run `Start-BCinaB`
   * After the command has finished, open a browser at http://localhost:8080. You should see the initial BCinaB frontend including at least two running containers. Those are providing BCinaB, if you stop one of them, it will no longer work
 * Stop
   * Run `Stop-BCinaB`
