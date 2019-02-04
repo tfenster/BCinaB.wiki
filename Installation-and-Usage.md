@@ -19,6 +19,9 @@ For all of the following tasks, open a PowerShell and run `Import-Module c:\full
 * Update
   * Run `Update-BCinaB` (this will stop BCinaB, download the current version of the BCinaB compose files and start BCinaB again)
 
+### Usage of license files
+If you want to be able to select a license file, you need to store them in c:\programdata\bcinab\licenses.
+
 ### What happens when the host machine restarts
 During restart unfortunately the latest Windows versions lose the Docker networks (see https://github.com/moby/moby/issues/38358). That means that you can’t simple restart the containers. The most failsafe way would be `Stop-BCinaB` (removes everything) and then `Start-BCinaB` again. That should create everything again and also only take a couple of seconds
 
